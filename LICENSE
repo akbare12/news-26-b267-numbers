@@ -4,6 +4,11 @@ MIT License
 
 Copyright (c) 2026 5QmsXndxbum2NMLJ8PuUAfWpAJH8c2ezYZ2CSR7Nt5ek
 
+This entry renders one newspaper front page image ("THE WORLD IN ONE DAY",
+Thursday 26 November 2026) from verified news of that day.
+Entry files: gen.py (Pillow renderer), main.py (stdlib-only copy),
+entry.png (1024x1024), README.md, owner.json.
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
